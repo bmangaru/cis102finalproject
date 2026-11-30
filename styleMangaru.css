@@ -1,0 +1,108 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+.navbar {
+    background-color: #f8f9fa;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 40px;
+}
+
+.navbar-items a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 16px;
+}
+
+.navbar-items a:hover {
+    background-color: #ddd;
+}
+
+
+.special-section {
+    background-color: #4B5320; 
+    color: black;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.special-section h1 {
+    font-size: 36px;
+}
+
+.details {
+    background-color: #4B5320; 
+    padding: 20px;
+    color: black;
+}
+
+
+.image-gallery {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image-gallery .row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px; 
+}
+
+.image-gallery img {
+    width: 45%; 
+    margin: 0 10px; 
+    border-radius: 5px;
+}
+
+
+.documentary-section {
+    background-color: #4B5320; 
+    padding: 20px;
+    color: black;
+    text-align: center;
+}
+
+.documentary-section h2 {
+    font-size: 28px; 
+}
+
+/* Video Section styles */
+.video-section {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; 
+    margin-top: 20px; 
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+.footer {
+    background-color: #f8f9fa;
+    padding: 10px;
+    text-align: center;
+}

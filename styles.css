@@ -1,0 +1,131 @@
+/*
+Author: Numbat Guardians
+Date: 29 April 2024
+File Name: styles.css
+*/
+/* CSS Reset */
+
+body, header, nav, main, footer, h1, div, img, ul, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+/* Style rules for body and images */
+body { 
+	background-color: #4B5320; 
+}
+
+
+/* Styles for Navigation bar */
+
+.navbar {
+	background-color:white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 60px;
+}
+
+.navbar-items a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 16px;
+}
+
+
+
+/* Style rules for content */
+
+
+/* Style rules for footer content */
+footer {
+	background-color: white;
+}
+
+footer p {
+	font-size: .95em;
+	text-align: center;
+	color: black;
+	padding: 0 1em;
+}
+
+footer p a {
+	color: black;
+	text-decoration: none;
+}
+
+/* Style rules for mobile viewport */
+
+/* Style rule for header */
+header {
+	position: -webkit-sticky;
+	position: sticky;
+	top: 0;
+	height:190px;
+}
+
+header img {
+	margin: 0 auto;
+}
+
+/* Media Query for Desktop Viewport*/
+@media screen and (min-width:769px) {
+
+
+	/* Desktop Viewport: Header*/
+	header {
+		width: 40%;
+		float: left;
+	}
+
+	/* Desktop Viewport: Nav*/
+	nav {
+		float: right;
+		width: 60%;
+		margin: 4em 0em 0 0;
+		padding-bottom: 4em;
+	}
+	
+	nav ul { 
+		text-align: left;
+	}
+		
+	nav li {
+		border; none;
+		display: inline-block;
+		font-size: 2em;
+	}
+	
+	nav li {
+		padding: .5em 0.5em;
+	}
+}
+
+/* Media Query for Large Desktop Viewports */
+@media screen and (min-width: 1921px) {
+
+	#container {
+		width: 1290px;
+		margin: 0 auto;
+	}	
+
+	table {
+		width: 80%;
+	}
+
+}
+/* Target the specific elements and change text color to black */
+.tel-link, .contact-email-link {
+    color: black;
+}
+/* Target the specific elements and change text color to black */
+.tel-link a {
+    color: black;
+}
+
+

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- This website template was created by: The Numbat Knowers -->
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact Us | Numbat Guardians</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Target the specific elements and change text color to black */
+        .tel-link a {
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <img src="logo.png" alt="Numbat Guardians Logo" class="logo">
+    <div class="navbar-items">
+        <a href="index.html">Home</a>
+        <a href="aboutMangaru.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<main>
+
+    <div id="contact">
+
+        <h1>Connect with us and become a member of our team today.</h1>
+        <h2 class="tel-link"><a href="tel:9147621057">We can be reached at: (914) 762-1057</a></h2>
+        <h4>Email us: <a href="mailto:numbatguardians@support.org" class="contact-email-link">numbatguardians@support.org</a></h4>
+        <h3>Come and visit our office located at: Pace University (Wilcox Hall), Pleasantville, NY 10570</h3>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1502.6918187118683!2d-73.80900219082832!3d41.1261504083146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2bf0863d60bcd%3A0x6d3da750192caeb6!2sWillcox%20Hall!5e0!3m2!1sen!2sus!4v1714936823198!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+    <div id="form">
+
+        <h2>Fill out the form below to receive updates.</h2>
+
+        <form> <!-- Start Form -->
+
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fName">First Name:</label>
+                <input type="text" id="fName" name="fName" required>
+
+                <label for="lName">Last Name:</label>
+                <input type="text" id="lName" name="lName" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+                <p>I would like to receive updates regarding:</p>
+                <label><input type="checkbox" name="interest" value="Projects">Projects</label>
+                <label><input type="checkbox" name="interest" value="Fundraiser Events">Fundraiser Events</label>
+                <label><input type="checkbox" name="news" value="News">News</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Questions</legend>
+                <label for="reference">Where did you hear about us?</label>
+                <select name="reference" id="reference">
+                    <option value="ad">Advertisement</option>
+                    <option value="friend">Friend</option>
+                    <option value="google">Google</option>
+                    <option value="social">Social Media</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="questions">What can we help you with?</label>
+                <textarea id="questions" name="questions" rows="5" cols="35"></textarea>
+            </fieldset>
+
+            <input type="submit" id="submit" value="Submit" class="btn">
+
+        </form> <!-- End Form -->
+
+    </div>
+
+</main>
+
+<!-- Footer content -->
+<footer>
+    <p>&copy; Copyright 2024. All Rights Reserved.</p>
+    <p><a href="mailto:numbatguardians@support.org">numbatguardians@support.org</a></p>
+</footer>
+
+</body>
+</html>
